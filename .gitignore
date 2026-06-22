@@ -1,0 +1,8 @@
+# Original source PDFs (copyrighted material)
+pdfs/
+
+# Intermediate extracted text files
+texts/
+
+# Temporary files
+mythos_output/

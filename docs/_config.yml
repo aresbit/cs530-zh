@@ -1,0 +1,8 @@
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+
+title: CS 530 几何与概率方法 · 中译版
+description: Geometric and Probabilistic Methods in Computer Science — Chinese Translation
+theme: jekyll-theme-cayman
